@@ -1,0 +1,73 @@
+/* Medium breakpoint: horizontal nav + dropdown second level */
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.nav-drawer {
+  display: none;
+}
+
+.primary-nav {
+  padding: 0 $gutter 1rem;
+}
+
+.nav-level1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.nav-item {
+  border-top: 0;
+  position: relative;
+}
+
+.nav-link {
+  padding: 0.8rem 0.85rem;
+}
+
+.nav-parent {
+  padding: 0.8rem 0.85rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-level2 {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 16rem;
+  background: $card;
+  border-radius: 0.6rem;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.14);
+  padding: 0.35rem 0;
+  display: none;
+  z-index: 20;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.nav-item.has-children:hover .nav-level2,
+.nav-item.has-children:focus-within .nav-level2 {
+  display: block;
+}
+
+.nav-level2 a {
+  padding: 0.65rem 1rem;
+}
+
+.feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.packages {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.testimonial-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}

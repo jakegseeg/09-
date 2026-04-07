@@ -1,0 +1,28 @@
+/* Large breakpoint: smaller anchors & more breathing room */
+
+.nav-link,
+.nav-parent {
+  font-size: 0.95rem;
+  padding: 0.75rem 0.7rem;
+}
+
+.nav-level2 {
+  min-width: 14rem;
+}
+
+.hero {
+  padding-top: 1.6rem;
+}
+
+.visual-tangent {
+  margin-top: 1.5rem;
+}
+
+.feature-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.feature__body {
+  padding: 0.8rem 0.7rem 1.05rem;
+}

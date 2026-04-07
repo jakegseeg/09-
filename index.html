@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peak Landscape &amp; Lighting</title>
+    <meta
+      name="description"
+      content="Peak Landscape &amp; Lighting provides yard care and safe outdoor lighting."
+    />
+
+    <!-- Google font for a home-services audience -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Hero slider photos: Unsplash (https://unsplash.com/license) — 16:9 crop, local copies -->
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="brand">
+        <img
+          src="images/logo-1x.png"
+          srcset="images/logo-1x.png 1x, images/logo-2x.png 2x, images/logo-3x.png 3x"
+          width="140"
+          height="40"
+          alt="Peak Landscape &amp; Lighting logo"
+        />
+        <div class="brand-text">
+          <span class="brand-name">Peak Landscape &amp; Lighting</span>
+          <span class="brand-tagline">Clean lines. Healthy lawns. Safe nights.</span>
+        </div>
+      </div>
+
+      <a class="header-phone" href="tel:18005550987">1-800-555-0987</a>
+
+      <button
+        type="button"
+        class="nav-drawer"
+        id="navDrawer"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        Menu
+      </button>
+    </header>
+
+    <nav id="primaryNav" class="primary-nav" aria-label="Primary navigation">
+      <ul class="nav-level1">
+        <li class="nav-item has-children" id="nav-services" aria-expanded="false">
+          <button class="nav-parent" type="button" aria-expanded="false">
+            Services <span class="tri" aria-hidden="true">▼</span>
+          </button>
+          <ul class="nav-level2">
+            <li><a class="nav-link" href="#mowing">Weekly Mowing</a></li>
+            <li><a class="nav-link" href="#cleanup">Seasonal Cleanups</a></li>
+            <li><a class="nav-link" href="#planting">Planting &amp; Beds</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="#lighting">Lighting</a></li>
+        <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials" aria-current="page">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="pageTitle">
+        <h1 id="pageTitle">Landscape &amp; Lighting, Done Right</h1>
+
+        <section class="slider" aria-label="Featured yard and lighting projects">
+          <input type="radio" name="slider" id="s1" checked />
+          <input type="radio" name="slider" id="s2" />
+          <input type="radio" name="slider" id="s3" />
+
+          <div class="slider__viewport">
+            <figure class="slide slide--1">
+              <img
+                src="images/slide-1.jpg"
+                srcset="images/slide-1-800.jpg 800w, images/slide-1.jpg 1600w"
+                sizes="(min-width: 72rem) 70rem, calc(100vw - 2rem)"
+                width="1600"
+                height="900"
+                decoding="async"
+                fetchpriority="high"
+                alt="Modern home at dusk with a manicured lawn and deck"
+              />
+              <figcaption>Sharp edges and weed-free curb appeal.</figcaption>
+            </figure>
+            <figure class="slide slide--2">
+              <img
+                src="images/slide-2.jpg"
+                srcset="images/slide-2-800.jpg 800w, images/slide-2.jpg 1600w"
+                sizes="(min-width: 72rem) 70rem, calc(100vw - 2rem)"
+                width="1600"
+                height="900"
+                decoding="async"
+                alt="Symmetrical garden path with flowering shrubs and hedges"
+              />
+              <figcaption>Defined beds and plantings that stay manageable.</figcaption>
+            </figure>
+            <figure class="slide slide--3">
+              <img
+                src="images/slide-3.jpg"
+                srcset="images/slide-3-800.jpg 800w, images/slide-3.jpg 1600w"
+                sizes="(min-width: 72rem) 70rem, calc(100vw - 2rem)"
+                width="1600"
+                height="900"
+                decoding="async"
+                alt="Backyard pool, patio, and lawn with a two-story home"
+              />
+              <figcaption>Outdoor spaces built for evenings and gatherings.</figcaption>
+            </figure>
+          </div>
+
+          <div class="slider__controls" aria-hidden="true">
+            <label for="s1">1</label>
+            <label for="s2">2</label>
+            <label for="s3">3</label>
+          </div>
+        </section>
+
+        <div class="visual-tangent" aria-hidden="true"></div>
+      </section>
+
+      <section class="features" aria-label="Service highlights">
+        <h2 class="section-title">What We Handle</h2>
+
+        <div class="feature-grid">
+          <article class="feature" id="mowing">
+            <div class="feature__media feature__media--mask-grass">
+              <img
+                src="images/feature-lawn.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                decoding="async"
+                alt="Neat green lawn and walkway in front of a modern home"
+              />
+            </div>
+            <div class="feature__body">
+              <h3>Precision Lawn Care</h3>
+            </div>
+          </article>
+
+          <article class="feature" id="cleanup">
+            <div class="feature__media feature__media--mask-mulch">
+              <img
+                src="images/feature-cleanup.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                decoding="async"
+                alt="Landscaped yard with patio seating and healthy plantings"
+              />
+            </div>
+            <div class="feature__body">
+              <h3>Seasonal Cleanups</h3>
+            </div>
+          </article>
+
+          <article class="feature" id="planting">
+            <div class="feature__media feature__media--mask-grass">
+              <img
+                src="images/feature-beds.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                decoding="async"
+                alt="Garden path lined with flowering shrubs and hedges"
+              />
+            </div>
+            <div class="feature__body">
+              <h3>Planting &amp; Beds</h3>
+            </div>
+          </article>
+
+          <article class="feature" id="lighting">
+            <div class="feature__media feature__media--mask-mulch">
+              <img
+                src="images/feature-lighting.jpg"
+                width="800"
+                height="500"
+                loading="lazy"
+                decoding="async"
+                alt="Low-voltage path lights along a walkway at dusk"
+              />
+            </div>
+            <div class="feature__body">
+              <h3>Landscape Lighting</h3>
+            </div>
+          </article>
+        </div>
+
+        <section class="packages" id="packages" aria-label="Package options">
+          <div class="package-card">
+            <h3>Starter</h3>
+            <p>For small yards: mowing schedule and basic lighting refresh.</p>
+          </div>
+          <div class="package-card">
+            <h3>Signature</h3>
+            <p>For growing spaces: add seasonal cleanup and upgraded path lighting.</p>
+          </div>
+        </section>
+      </section>
+
+      <section class="testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
+        <h2 id="testimonialsTitle">Neighbor Testimonials</h2>
+
+        <div class="testimonial-row">
+          <article class="testimonial">
+            <svg
+              class="testimonial__photo"
+              viewBox="0 0 120 120"
+              width="110"
+              height="110"
+              role="img"
+              aria-label="Portrait of Danielle, standing near a lit walkway"
+            >
+              <title>Portrait of Danielle, standing near a lit walkway</title>
+              <defs>
+                <clipPath id="clip-testimonial-1" clipPathUnits="objectBoundingBox">
+                  <polygon points="0,0.07 1,0 1,0.85 0.5,1 0,0.85" />
+                </clipPath>
+              </defs>
+              <image
+                href="images/testimonial-1.jpg"
+                width="120"
+                height="120"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#clip-testimonial-1)"
+              />
+            </svg>
+            <div class="testimonial__body">
+              <p class="testimonial__quote">“Our steps are easier to see, and the yard looks amazing after dark.”</p>
+              <p class="testimonial__byline">— Danielle H., Riverside</p>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <svg
+              class="testimonial__photo"
+              viewBox="0 0 120 120"
+              width="110"
+              height="110"
+              role="img"
+              aria-label="Portrait of Marcus, relaxing by a patio at night"
+            >
+              <title>Portrait of Marcus, relaxing by a patio at night</title>
+              <defs>
+                <clipPath id="clip-testimonial-2" clipPathUnits="objectBoundingBox">
+                  <polygon points="0,0.07 1,0 1,0.85 0.5,1 0,0.85" />
+                </clipPath>
+              </defs>
+              <image
+                href="images/testimonial-2.jpg"
+                width="120"
+                height="120"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#clip-testimonial-2)"
+              />
+            </svg>
+            <div class="testimonial__body">
+              <p class="testimonial__quote">“They fixed the messy edges and designed lighting that feels calm, not loud.”</p>
+              <p class="testimonial__byline">— Marcus T., Lakeview</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contactTitle">
+        <h2 id="contactTitle">Ready for a walk-through?</h2>
+        <p>
+          Call <a href="tel:18005550987">1-800-555-0987</a> for availability, or
+          use the phone number to schedule a quick yard assessment.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; <span id="year"></span> &bull; Jake Seegmiller
+      </p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
