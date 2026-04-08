@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Peak Landscape &amp; Lighting</title>
+    <title>Hilltop Landscape &amp; Lighting</title>
     <meta
       name="description"
-      content="Peak Landscape &amp; Lighting provides yard care and safe outdoor lighting."
+      content="Hilltop Landscape &amp; Lighting provides yard care and safe outdoor lighting."
     />
 
     <!-- Google font for a home-services audience -->
@@ -26,14 +26,13 @@
     <header class="site-header" id="top">
       <div class="brand">
         <img
-          src="images/logo-1x.png"
-          srcset="images/logo-1x.png 1x, images/logo-2x.png 2x, images/logo-3x.png 3x"
-          width="140"
-          height="40"
-          alt="Peak Landscape &amp; Lighting logo"
+          src="images/logo-hilltop-header.png"
+          width="64"
+          height="80"
+          alt="Hilltop Landscape &amp; Lighting logo"
         />
         <div class="brand-text">
-          <span class="brand-name">Peak Landscape &amp; Lighting</span>
+          <span class="brand-name">Hilltop Landscape &amp; Lighting</span>
           <span class="brand-tagline">Clean lines. Healthy lawns. Safe nights.</span>
         </div>
       </div>
@@ -75,13 +74,20 @@
       <section class="hero" aria-labelledby="pageTitle">
         <h1 id="pageTitle">Landscape &amp; Lighting, Done Right</h1>
 
-        <section class="slider" aria-label="Featured yard and lighting projects">
-          <input type="radio" name="slider" id="s1" checked />
-          <input type="radio" name="slider" id="s2" />
-          <input type="radio" name="slider" id="s3" />
+        <section
+          class="hero-slider"
+          id="heroSlider"
+          tabindex="0"
+          aria-roledescription="carousel"
+          aria-label="Featured yard and lighting projects"
+        >
+          <p id="heroSliderHelp" class="visually-hidden">
+            Carousel with three slides. Use Previous and Next buttons, slide dots, arrow keys when focused, or swipe on a touch screen.
+          </p>
+          <div class="hero-slider__live visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-          <div class="slider__viewport">
-            <figure class="slide slide--1">
+          <div class="hero-slider__viewport">
+            <figure class="hero-slider__slide is-active" aria-hidden="false">
               <img
                 src="images/slide-1.jpg"
                 srcset="images/slide-1-800.jpg 800w, images/slide-1.jpg 1600w"
@@ -94,7 +100,7 @@
               />
               <figcaption>Sharp edges and weed-free curb appeal.</figcaption>
             </figure>
-            <figure class="slide slide--2">
+            <figure class="hero-slider__slide" aria-hidden="true">
               <img
                 src="images/slide-2.jpg"
                 srcset="images/slide-2-800.jpg 800w, images/slide-2.jpg 1600w"
@@ -102,11 +108,12 @@
                 width="1600"
                 height="900"
                 decoding="async"
+                loading="lazy"
                 alt="Symmetrical garden path with flowering shrubs and hedges"
               />
               <figcaption>Defined beds and plantings that stay manageable.</figcaption>
             </figure>
-            <figure class="slide slide--3">
+            <figure class="hero-slider__slide" aria-hidden="true">
               <img
                 src="images/slide-3.jpg"
                 srcset="images/slide-3-800.jpg 800w, images/slide-3.jpg 1600w"
@@ -114,20 +121,42 @@
                 width="1600"
                 height="900"
                 decoding="async"
+                loading="lazy"
                 alt="Backyard pool, patio, and lawn with a two-story home"
               />
               <figcaption>Outdoor spaces built for evenings and gatherings.</figcaption>
             </figure>
+
+            <button
+              type="button"
+              class="hero-slider__arrow hero-slider__arrow--prev"
+              aria-label="Previous slide"
+              aria-describedby="heroSliderHelp"
+            >
+              <span aria-hidden="true">&#8592;</span>
+            </button>
+            <button
+              type="button"
+              class="hero-slider__arrow hero-slider__arrow--next"
+              aria-label="Next slide"
+              aria-describedby="heroSliderHelp"
+            >
+              <span aria-hidden="true">&#8594;</span>
+            </button>
           </div>
 
-          <div class="slider__controls" aria-hidden="true">
-            <label for="s1">1</label>
-            <label for="s2">2</label>
-            <label for="s3">3</label>
+          <div class="hero-slider__dots" role="group" aria-label="Slide indicators">
+            <button
+              type="button"
+              class="hero-slider__dot"
+              aria-label="Show slide 1 of 3"
+              aria-current="true"
+            ></button>
+            <button type="button" class="hero-slider__dot" aria-label="Show slide 2 of 3"></button>
+            <button type="button" class="hero-slider__dot" aria-label="Show slide 3 of 3"></button>
           </div>
         </section>
 
-        <div class="visual-tangent" aria-hidden="true"></div>
       </section>
 
       <section class="features" aria-label="Service highlights">
@@ -135,14 +164,14 @@
 
         <div class="feature-grid">
           <article class="feature" id="mowing">
-            <div class="feature__media feature__media--mask-grass">
+            <div class="feature__media">
               <img
-                src="images/feature-lawn.jpg"
+                src="images/feature-lawn.png"
                 width="800"
-                height="500"
+                height="457"
                 loading="lazy"
                 decoding="async"
-                alt="Neat green lawn and walkway in front of a modern home"
+                alt="Close-up of a walk-behind lawnmower engine on a green lawn"
               />
             </div>
             <div class="feature__body">
@@ -151,14 +180,14 @@
           </article>
 
           <article class="feature" id="cleanup">
-            <div class="feature__media feature__media--mask-mulch">
+            <div class="feature__media">
               <img
-                src="images/feature-cleanup.jpg"
+                src="images/feature-cleanup.png"
                 width="800"
-                height="500"
+                height="417"
                 loading="lazy"
                 decoding="async"
-                alt="Landscaped yard with patio seating and healthy plantings"
+                alt="Garden rake on stone with wooden crates in the background"
               />
             </div>
             <div class="feature__body">
@@ -167,14 +196,14 @@
           </article>
 
           <article class="feature" id="planting">
-            <div class="feature__media feature__media--mask-grass">
+            <div class="feature__media">
               <img
-                src="images/feature-beds.jpg"
+                src="images/feature-beds.png"
                 width="800"
-                height="500"
+                height="417"
                 loading="lazy"
                 decoding="async"
-                alt="Garden path lined with flowering shrubs and hedges"
+                alt="Gloved hand using a hand trowel among white flowers and green plants"
               />
             </div>
             <div class="feature__body">
@@ -183,14 +212,14 @@
           </article>
 
           <article class="feature" id="lighting">
-            <div class="feature__media feature__media--mask-mulch">
+            <div class="feature__media">
               <img
-                src="images/feature-lighting.jpg"
+                src="images/feature-lighting.png"
                 width="800"
                 height="500"
                 loading="lazy"
                 decoding="async"
-                alt="Low-voltage path lights along a walkway at dusk"
+                alt="Warm bokeh string lights with a stylized white grass edge along the bottom"
               />
             </div>
             <div class="feature__body">
@@ -199,16 +228,7 @@
           </article>
         </div>
 
-        <section class="packages" id="packages" aria-label="Package options">
-          <div class="package-card">
-            <h3>Starter</h3>
-            <p>For small yards: mowing schedule and basic lighting refresh.</p>
-          </div>
-          <div class="package-card">
-            <h3>Signature</h3>
-            <p>For growing spaces: add seasonal cleanup and upgraded path lighting.</p>
-          </div>
-        </section>
+        
       </section>
 
       <section class="testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
@@ -216,28 +236,14 @@
 
         <div class="testimonial-row">
           <article class="testimonial">
-            <svg
+            <img
               class="testimonial__photo"
-              viewBox="0 0 120 120"
+              src="images/testimonial-danielle.jpg"
               width="110"
               height="110"
-              role="img"
-              aria-label="Portrait of Danielle, standing near a lit walkway"
-            >
-              <title>Portrait of Danielle, standing near a lit walkway</title>
-              <defs>
-                <clipPath id="clip-testimonial-1" clipPathUnits="objectBoundingBox">
-                  <polygon points="0,0.07 1,0 1,0.85 0.5,1 0,0.85" />
-                </clipPath>
-              </defs>
-              <image
-                href="images/testimonial-1.jpg"
-                width="120"
-                height="120"
-                preserveAspectRatio="xMidYMid slice"
-                clip-path="url(#clip-testimonial-1)"
-              />
-            </svg>
+              decoding="async"
+              alt="Portrait of Danielle H."
+            />
             <div class="testimonial__body">
               <p class="testimonial__quote">“Our steps are easier to see, and the yard looks amazing after dark.”</p>
               <p class="testimonial__byline">— Danielle H., Riverside</p>
@@ -245,30 +251,16 @@
           </article>
 
           <article class="testimonial">
-            <svg
+            <img
               class="testimonial__photo"
-              viewBox="0 0 120 120"
+              src="images/testimonial-marcus.jpg"
               width="110"
               height="110"
-              role="img"
-              aria-label="Portrait of Marcus, relaxing by a patio at night"
-            >
-              <title>Portrait of Marcus, relaxing by a patio at night</title>
-              <defs>
-                <clipPath id="clip-testimonial-2" clipPathUnits="objectBoundingBox">
-                  <polygon points="0,0.07 1,0 1,0.85 0.5,1 0,0.85" />
-                </clipPath>
-              </defs>
-              <image
-                href="images/testimonial-2.jpg"
-                width="120"
-                height="120"
-                preserveAspectRatio="xMidYMid slice"
-                clip-path="url(#clip-testimonial-2)"
-              />
-            </svg>
+              decoding="async"
+              alt="Portrait of Marcus T."
+            />
             <div class="testimonial__body">
-              <p class="testimonial__quote">“They fixed the messy edges and designed lighting that feels calm, not loud.”</p>
+              <p class="testimonial__quote">“They fixed the messy edges and designed lighting that feels warm and cozy, not harsh.”</p>
               <p class="testimonial__byline">— Marcus T., Lakeview</p>
             </div>
           </article>
@@ -291,5 +283,6 @@
     </footer>
 
     <script src="js/main.js" defer></script>
+    <script src="js/hero-slider.js" defer></script>
   </body>
 </html>
